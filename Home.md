@@ -8,26 +8,9 @@ I will update this welcome home page with latest updates and patch notes, as wel
 
 ## Current App Features 🎉✨
 
-+ **Speech to Speech:** Open mic using VAD to allow for STT and TTS to talk with the virtual assistant.
-+ **STT:** STT uses `faster-whisper` and a little code to make a VAD system so that the mic is always listening for input. A total hands free experience. The mic/transcriptions can be stopped and started with a button.
-+ **TTS:** TTS using `openai-edge-tts` so that the chatbot responds in voice too.
-
-+ **Chat History:** Chat history is appended to a variable so that the AI has all the relevant context needed for the current conversation.
-+ **Chat Logs:** Chat logs are exported as a json file, for debugging and training purposes.
-
-+ **Web UI:** Local webpage as UI, allowing a chat box for easy visual display of the chat.
-+ **Buttons in UI:** Start/Stop Listening (transcription), Start/Stop Timer (for auto self prompting), Clear History (in UI only) and End Chat to close the app.
-+ **Set User ID:** Can manually change and set the user id
-+ **Chatbox:** Names and time stamps are visible in chat bubbles, and a button to scroll to bottom if you scrolled up.
-
-+ **Self Prompting:** A small timer that rolls a random number between 5s-30s so that the virtual assistant can continue the conversation on its own, to minimize extended silence and also to carry the conversation more "naturally".
-
-+ **User Profile Manager:** Saves a json for the user id, allowing the app to save relevant information (based on some keywords I picked).
-Some user info could be preferences (likes/dislikes), important dates, hobbies, foods, activities, skills, etc. Just general ways for the assistant to better interact with the user.
-+ **Preferences Module:** For extracting if there are mentions of user preferences in an input transcription. 
-
-+ **Memory Manager:** A module to handle the creation, organization, adding, removing and searching of things that are deemed relevant for the conversation or use profile. Will also be used in the future to organize previous conversations, make summarizations of chat logs (so that they aren't way too long) and storage of other data relevant to the assistant's tasks/features.
-+ **Memory Storage:** A module to handle storage of larger memories and context, in the long term, via vector embeddings in json files. (Will be further developed in the future.)
++ **Speech & Text Chat**
++ **Locally Hosted LLM**
++ **And More!**
 
 ## [Version 0.4.4 Patch Notes 📝 (April 26, 2023): Browser UI Update!](https://github.com/LumiBunny/BnuuyBotApp/wiki/1.-Patch-Notes):
 Overhauled the browser UI to make it more visually pleasing and user friendly.
