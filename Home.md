@@ -12,7 +12,7 @@ I will update this welcome home page with latest updates and patch notes, as wel
 + **Locally Hosted LLM**
 + **And More!**
 
-## [Version 0.4.4 Patch Notes 📝 (April 26, 2023): Browser UI Update!](https://github.com/LumiBunny/BnuuyBotApp/wiki/1.-Patch-Notes):
+## [Version 0.4.4 Patch Notes 📝 (April 26, 2025): Browser UI Update!](https://github.com/LumiBunny/BnuuyBotApp/wiki/1.-Patch-Notes):
 Overhauled the browser UI to make it more visually pleasing and user friendly.
 
 + Buttons
