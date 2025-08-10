@@ -37,7 +37,7 @@ Follow these steps to get BunnyBot up and running.
 3. **Install Python Dependencies:**
    * `pip install -r requirements.txt`
 4. Run the Application:
-   * `python main.py`
+   * `python app.py`
 
 ### My Working Setup:
 As this is an app in early development, I have not used or tested it on any other hardware. Here is my current PC configuration:
